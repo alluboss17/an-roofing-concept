@@ -169,7 +169,7 @@ details p { margin: -5px 70px 26px 0; color: var(--muted); line-height: 1.8; }
 .quote-form { background: var(--cream); color: var(--ink); padding: 38px; }
 .field-row { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
 .quote-form label { display: block; margin-bottom: 20px; font-size: 10px; font-weight: 900; letter-spacing: .11em; text-transform: uppercase; }
-.quote-form input, .quote-form select, .quote-form textarea { width: 100%; margin-top: 9px; border: 1px solid #d7d1c8; background: #fffdf9; padding: 15px 16px; color: var(--ink); outline: none; text-transform: none; letter-spacing: 0; }
+.quote-form input, .quote-form select, .quote-form textarea { width: 100%; margin-top: 9px; border: 1px solid #d7d1c8; background: #fffdf9; padding: 15px 16px; color: var(--ink); font-size: 16px; outline: none; text-transform: none; letter-spacing: 0; }
 .quote-form input:focus, .quote-form select:focus, .quote-form textarea:focus { border-color: var(--accent); box-shadow: 0 0 0 3px rgba(213,93,42,.12); }
 .form-note { margin: 13px 0 0; color: #858b87; font-size: 10px; }
 .form-success { display: flex; align-items: flex-start; gap: 18px; padding: 32px; background: var(--cream); color: var(--ink); }
